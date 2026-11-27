@@ -35,7 +35,7 @@ Imparto clase en ciclos formativos de Grado Medio, Grado Superior y Cursos de Es
 <p align="center">
   <a href="https://www.linkedin.com/in/marcosjurado" target="_blank">LinkedIn</a> ·
   <a href="https://x.com/0xRh4ps00dy" target="_blank">X (Twitter)</a> ·
-  <a href="mailto:rhapsoody1975@gmail.com" target="_blank">Email</a>
+  <a href="mailto:marcosjurado83@gmail.com" target="_blank">Email</a>
 </p>
 
 ---
