@@ -1,44 +1,43 @@
-<h1 align="center">👋 ¡Hola mundo! Soy Marcos</h1>
+<h1 align="center">👋 ¡Hola, mundo! Soy Marcos</h1>
 <p align="center">
-  🕵️‍♂️ Bug Bounty Hunter Newbie · 🛡️ Ethical Hacker Newbie · 👨‍🏫 Profesor de Formación Profesional de las famílias de Informática y Comunicaciones e Imagen y Sonido
+  🛡️ <strong>Ethical Hacker</strong> · 🕵️‍♂️ <strong>Bug Bounty Hunter</strong> · 👨‍🏫 <strong>Profesor de FP (Informática y Comunicaciones / Imagen y Sonido)</strong>
 </p>
 
 ---
 
 ## 🔥 Sobre mí
-Actualmente, soy profesor de Formación Profesional en las familias profesionales de Informática y Comunicaciones, e Imagen y Sonido. Compagino la docencia con mi pasión por el hacking ético: participo activamente en plataformas de Capture The Flag como Hack The Box y TryHackMe, y sigo formándome en este ámbito.
+Soy profesor de Formación Profesional y compaginó la docencia con la ciberseguridad ofensiva. Mi perfil combina el diseño, el desarrollo y la seguridad técnica: provengo del sector de las artes gráficas (**Técnico Superior en Gráfica Publicitaria** y **Graduado en Multimedia**), una base creativa y técnica que aplico hoy tanto en el aula como analizando aplicaciones web y APIs.
 
-En el plano profesional provengo del sector de las artes gráficas. Soy Técnico Superior en Gráfica Publicitaria y Graduado en Multimedia. Con los años descubrí mi interés por el hacking ético y obtuve certificaciones como eJPTv2, CWES (anteriormente CBBH) y CRTA.
-
-Actualmente, me estoy especializando en vulnerabilidades Broken Access Control y IDORs, en mi tiempo libre, busco aplicar este conocimiento para conseguir mi primer informe válido en el mundo del Bug Bounty.
+En el ámbito de la seguridad ofensiva, me formo de manera continua en plataformas como **Hack The Box** y **TryHackMe**, y cuento con las certificaciones prácticas **eJPTv2**, **CWES** *(antes CBBH)*, **CRTA** y **API-RTA**. Actualmente centro mi investigación en vulnerabilidades de **Broken Access Control** e **IDORs**, aplicando este enfoque en programas de **Bug Bounty** y desarrollando mis propias herramientas de reconocimiento y automatización.
 
 ---
 
-## 🧠 Áreas que me apasionan
-- 🔓 Hacking ético 
-- 🧰 Bug Bounty  
+## 🛡️ Certificaciones y áreas de enfoque
+- **Certificaciones:** `eJPTv2` · `CWES` *(Certified Web Exploitation Specialist)* · `CRTA` · `API-RTA`
+- **Especialización técnica:** Seguridad web y de APIs, *Broken Access Control*, *IDORs* y automatización de reconocimiento.
+- **Desarrollo:** Scripting en Python, desarrollo web y creación de entornos interactivos y videojuegos.
 
 ---
 
-## 🧑‍🏫 Sobre mi trabajo docente
-Enseño en ciclos formativos de grado superior, grado medio y cursos de especialización de las famílias profesionas de Informática y Comunicaciones e Imagen y Sonido.
-Fomento el pensamiento crítico, la creatividad técnica y el aprendizaje práctico a través de proyectos reales.
+## 🧑‍🏫 Labor docente
+Imparto clase en ciclos formativos de Grado Medio, Grado Superior y Cursos de Especialización dentro de las familias profesionales de **Informática y Comunicaciones** e **Imagen y Sonido**. En mis módulos apuesto por el aprendizaje basado en proyectos reales, el pensamiento crítico y la resolución práctica de problemas técnicos.
 
 ---
 
 ## 🧪 En qué estoy trabajando ahora
-- 💣 Participando en programas de **Bug Bounty**  
+- 🎯 Auditoría de aplicaciones web y APIs en programas de **Bug Bounty**.
+- 🛠️ Desarrollo de herramientas propias de automatización, reconocimiento y análisis de superficie de exposición.
+- 📚 Creación de recursos didácticos interactivos y entornos prácticos para el aula.
 
 ---
 
 ## 💬 Contacto
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/marcosjurado" target="_blank">LinkedIn</a> ·
-  <a href="https://x.com/0xRh4ps00dy" target="_blank">Twitter</a> ·
+  <a href="https://x.com/0xRh4ps00dy" target="_blank">X (Twitter)</a> ·
   <a href="mailto:rhapsoody1975@gmail.com" target="_blank">Email</a>
 </p>
 
 ---
 
-## 🌱 Frase favorita
-> "Hackear es entender cómo algo funciona… y usarlo para crear algo mejor."
+> *"Hackear es entender cómo funciona algo... y usarlo para construir algo mejor."*
